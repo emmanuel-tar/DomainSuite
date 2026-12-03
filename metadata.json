@@ -1,0 +1,6 @@
+{
+  "name": "Retail ERP & POS System",
+  "description": "Enterprise-grade integrated retail platform combining high-speed Point of Sale (POS) checkout with inventory tracking, batch/expiry management, procurement, finance, CRM, HR payroll, and real-time executive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

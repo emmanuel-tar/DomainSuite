@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "RetailMan ERP & POS System",
+  "short_name": "RetailMan",
+  "description": "Enterprise Retail ERP & Point of Sale with offline IndexedDB sync, Windows desktop & thermal hardware support.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#152c4d",
+  "theme_color": "#3097D1",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
